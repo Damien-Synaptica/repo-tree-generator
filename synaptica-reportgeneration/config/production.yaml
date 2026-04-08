@@ -1,0 +1,7 @@
+# Synaptica ReportGeneration -- Production Configuration
+# Overrides base.yaml for production on internserver1.
+# All paths default to base.yaml (/mnt/data/ReportDatabase/).
+
+vep_executable: /home/artoghrul/ensembl-vep/vep
+
+log_level: WARNING

@@ -1,0 +1,101 @@
+# Synaptica ReportGeneration -- Base Configuration
+# This file contains all configuration keys with default values.
+# Environment-specific files (development.yaml, production.yaml, test.yaml)
+# override these values.
+
+# --- Paths ---
+
+# Root data path
+data_root: /mnt/internserver1_data/ReportDatabase/
+
+# MANE translation file
+MANE.GRCh38.v1.5: ${data_root}/Ensembl/MANE.GRCh38.v1.5.summary.csv
+
+# Master gene list with ENSG/ENST/ENSP/PDB identifiers
+gene_list_path: ${data_root}/UniProt/gene_list.csv
+
+# VEP input/output directory (split into 10 shards)
+VEP_path: ${data_root}/VEP/
+
+# Local Ensembl VEP installation
+vep_executable: /usr/local/bin/vep
+
+# Main output directory for variant annotations
+synaptica_path: ${data_root}/Synaptica/
+
+# UniProt XML files per gene
+uniprot_path: ${data_root}/UniProt/
+
+# AlphaFold2 PDB structure files
+pdb_directory: ${data_root}/Annotations_Data/AF2_DefaultStructures/
+
+# Pre-computed amino acid network pickle files
+aan_directory: ${data_root}/AAN
+
+# IUPHAR drug-target interactions
+iuphar_path: ${data_root}/IUPHAR/interactions.csv
+
+# Human Protein Atlas expression data
+hpa_path: ${data_root}/Transcriptomics/HumanProteinAtlas/
+
+# SwissBioPics subcellular localization SVG template
+default_subcellular_svg: ${data_root}/SwissBioPics/Animal_cells.svg
+
+# UniProt subcellular location definitions
+subcell_description_path: ${data_root}/UniProt/subcell.txt
+
+# Residue-level feature annotations
+residue_features_path: ${data_root}/ResidueLevel/ResidueLevelFeatures.tsv
+
+# ClinVar XML and SQLite databases
+clinvar_path: ${data_root}/ClinVar/
+
+# ClinGen validity and actionability data
+clingen_path: ${data_root}/ClinGen/
+
+# MedGen mapping files
+medgen_path: ${data_root}/MedGen/
+
+# SQLite citations database
+citations_db: ${data_root}/PubMed/citations.db
+
+# Jensen Lab DISEASES database
+diseases_db: ${data_root}/DiseasesDB
+
+# LitVar2 variant-literature index
+litvar_db: ${data_root}/LitVar/
+
+# Functional annotation prediction files
+func_file_bosselman: ${data_root}/FuncAnnotations/bosselman_mlt_predictions.parquet
+func_file_mission: ${data_root}/FuncAnnotations/3B_BF_GO_inference_predictions.csv
+func_file_literature: ${data_root}/FuncAnnotations/FunctionalStudies_Synaptica.tsv
+
+# ClinicalTrials.gov JSON data
+clinical_trial_db: ${data_root}/ClinicalTrials/
+
+# Human Disease Ontology OBO file
+disease_ontology_file: ${data_root}/DiseasesDB/HumanDO.obo
+
+# Synaptica treatment history dataset
+treatment_dataset: ${data_root}/Synaptica/Treatment/SynapticaTreatmentDataset.csv
+
+# Human Phenotype Ontology files
+hpo_path: ${data_root}/HPO/
+
+# --- Pipeline Settings ---
+
+# Number of VEP processing shards
+vep_split_count: 10
+
+# Default variant type
+default_run_type: SNV
+
+# Default test variant count
+default_test_number: 10
+
+# Disease Ontology minimum depth filter (exclude broad terms)
+disease_min_depth: 2
+
+# --- Logging ---
+log_level: INFO
+log_dir: logs/

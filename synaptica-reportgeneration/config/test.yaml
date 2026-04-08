@@ -1,0 +1,11 @@
+# Synaptica ReportGeneration -- Test Configuration
+# Overrides base.yaml for running tests with mock/fixture data.
+
+gene_list_path: tests/fixtures/gene_list.csv
+VEP_path: tests/fixtures/vep/
+synaptica_path: tests/fixtures/output/
+uniprot_path: tests/fixtures/uniprot/
+clinvar_path: tests/fixtures/clinvar/
+
+default_test_number: 2
+log_level: DEBUG

@@ -1,0 +1,89 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "synaptica-reportgeneration"
+version = "1.0.0"
+description = "Bioinformatics pipeline for clinical genetic variant annotation reports across epilepsy-related ion channel genes"
+readme = "README.md"
+license = {text = "Proprietary"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Synaptica"},
+]
+keywords = [
+    "bioinformatics",
+    "variant-annotation",
+    "epilepsy",
+    "ion-channels",
+    "ACMG-AMP",
+    "clinical-genomics",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Operating System :: POSIX :: Linux",
+]
+
+dependencies = [
+    "pandas>=1.5.0",
+    "numpy>=1.23.0",
+    "biopython>=1.80",
+    "requests>=2.28.0",
+    "pyyaml>=6.0",
+    "lxml>=4.9.0",
+    "tqdm>=4.64.0",
+    "biographs>=0.1.0",
+    "pard>=0.1.0",
+    "selenium>=4.8.0",
+    "PyPDF2>=3.0.0",
+    "pyzotero>=1.5.0",
+    "pyarrow>=10.0.0",
+    "omegaconf>=2.3.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+    "ruff>=0.1.0",
+    "mypy>=1.0",
+]
+notebooks = [
+    "matplotlib>=3.6.0",
+    "jupyter>=1.0.0",
+    "seaborn>=0.12.0",
+]
+
+[project.scripts]
+synaptica = "synaptica.cli.main:cli_entry"
+synaptica-batch = "synaptica.cli.batch:main"
+synaptica-variant = "synaptica.cli.variant:main"
+synaptica-update = "synaptica.cli.update:main"
+synaptica-manage = "synaptica.cli.manage:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true

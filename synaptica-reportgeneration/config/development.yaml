@@ -1,0 +1,34 @@
+# Synaptica ReportGeneration -- Development Configuration
+# Overrides base.yaml for local development on internpc.
+
+#data_root: "/mnt/scratch1/MissION/"
+data_root: "/mnt/internserver1_data/damien_test/"
+
+# Mount point differs on internpc (NFS remote mount)
+#gene_list_path: /mnt/internserver1_data/damien_test/UniProt/gene_list.csv
+#VEP_path: /mnt/internserver1_data/damien_test/VEP/
+#vep_executable: /home/artoghrul/ensembl-vep/vep
+#synaptica_path: /mnt/internserver1_data/damien_test/Synaptica/
+#uniprot_path: /mnt/internserver1_data/damien_test/UniProt/
+#pdb_directory: /mnt/internserver1_data/Annotations_Data/AF2_DefaultStructures/
+#aan_directory: /mnt/internserver1_data/damien_test/AAN
+#iuphar_path: /mnt/internserver1_data/damien_test/IUPHAR/interactions.csv
+#hpa_path: /mnt/internserver1_data/damien_test/Transcriptomics/HumanProteinAtlas/
+#default_subcellular_svg: /mnt/internserver1_data/damien_test/SwissBioPics/Animal_cells.svg
+#subcell_description_path: /mnt/internserver1_data/damien_test/UniProt/subcell.txt
+#residue_features_path: /mnt/internserver1_data/damien_test/ResidueLevel/ResidueLevelFeatures.tsv
+#clinvar_path: /mnt/internserver1_data/damien_test/ClinVar/
+#clingen_path: /mnt/internserver1_data/damien_test/ClinGen/
+#medgen_path: /mnt/internserver1_data/damien_test/MedGen/
+#citations_db: /mnt/internserver1_data/damien_test/PubMed/citations.db
+#diseases_db: /mnt/internserver1_data/damien_test/DiseasesDB
+#litvar_db: /mnt/internserver1_data/damien_test/LitVar/
+#func_file_bosselman: /mnt/internserver1_data/damien_test/FuncAnnotations/bosselman_mlt_predictions.parquet
+#func_file_mission: /mnt/internserver1_data/damien_test/FuncAnnotations/3B_BF_GO_inference_predictions.csv
+#func_file_literature: /mnt/internserver1_data/damien_test/FuncAnnotations/FunctionalStudies_Synaptica.tsv
+#clinical_trial_db: /mnt/internserver1_data/damien_test/ClinicalTrials/
+#disease_ontology_file: /mnt/internserver1_data/damien_test/DiseasesDB/HumanDO.obo
+#treatment_dataset: /mnt/internserver1_data/damien_test/Synaptica/Treatment/SynapticaTreatmentDataset.csv
+#hpo_path: /mnt/internserver1_data/damien_test/HPO/
+
+log_level: DEBUG
